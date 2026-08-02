@@ -1902,7 +1902,7 @@ canvas {
 
 .contact__links a {
   display: flex;
-  width: 33.333%;
+  width: 25%;
   justify-content: space-between;
   padding: 1rem;
   border-right: 1px solid var(--paper);
