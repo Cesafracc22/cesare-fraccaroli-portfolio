@@ -937,7 +937,7 @@ canvas {
 
 .chart-row i {
   display: block;
-  width: 0;
+  width: var(--value, 0%);
   height: 12px;
   background: var(--ink);
 }
