@@ -6,16 +6,17 @@
 
 \documentclass[a4paper,11pt]{article}
 
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
 \usepackage{latexsym}
 \usepackage[empty]{fullpage}
 \usepackage{titlesec}
-\usepackage{marvosym}
-\usepackage[usenames,dvipsnames]{color}
+\usepackage{lmodern}
+\usepackage{xcolor}
 \usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}
 \usepackage{fancyhdr}
 \usepackage[english]{babel}
-\usepackage{tabularx}
 \usepackage{needspace}
 
 \pagestyle{fancy}
@@ -44,20 +45,18 @@
   \item\small{#1 \vspace{0pt}}
 }
 
-\newcommand{\resumeSubheading}[4]{
-  \needspace{5\baselineskip}\vspace{1pt}\item
-  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
-    \textbf{#1} & #2 \\
-    \textit{\small #3} & \textit{\small #4} \\
-  \end{tabular*}\vspace{-2pt}
+% One flowing column. Dates sit on the same line as the title so
+% visual order and PDF text order stay the same. No tabulars or boxes.
+\newcommand{\resumeSubheading}[4]{%
+  \needspace{4\baselineskip}\vspace{1pt}\item
+  \small\textbf{#1} $|$ #2\ifstrempty{#4}{}{ $|$ #4}\par
+  \small\textit{#3}\vspace{0pt}%
 }
 
-\newcommand{\resumeProjectHeading}[3]{
-  \needspace{6\baselineskip}\item
-  \begin{tabular*}{0.97\textwidth}[t]{@{}p{0.74\textwidth}@{\extracolsep{\fill}}r@{}}
-    \small\textbf{#1} & \small #2 \\
-    \multicolumn{2}{@{}p{0.97\textwidth}@{}}{\small\textit{#3}} \\
-  \end{tabular*}\vspace{-2pt}
+\newcommand{\resumeProjectHeading}[3]{%
+  \needspace{5\baselineskip}\item
+  \small\textbf{#1} $|$ #2\par
+  \small\textit{#3}\vspace{0pt}%
 }
 
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}, itemsep=1pt, topsep=2pt]}
@@ -91,7 +90,7 @@
     \textbf{Programming \& Databases}{: Python, C++, SQL (Relational Databases, ER Modelling), C, C\#, Java, Bash, LaTeX} \\
     \textbf{AI, LLM Workflows \& NLP}{: PyTorch, Hugging Face Transformers, PEFT (LoRA/QLoRA), Ollama (local LLM inference), OpenClaw, multi-provider APIs, tool-use agents, workflow automation, NLTK, Scikit-learn, XGBoost, RAPIDS cuML, OpenCV, Kornia, Gymnasium, MetaDrive, Tianshou} \\
     \textbf{Application, Data \& UI Tooling}{: FastAPI, Streamlit, Pandas, NumPy, Matplotlib, Seaborn, Unity WebGL} \\
-    \textbf{Quality Engineering, Packaging \& Systems}{: GoogleTest (unit testing), Git / GitHub (Gitflow, Conventional Commits), uv, Conda / Mamba, Linux (Pop!\textunderscore OS / Ubuntu), Windows, macOS, Tailscale, SSH, self-hosting}
+    \textbf{Quality Engineering, Packaging \& Systems}{: GoogleTest (unit testing), Git / GitHub (Gitflow, Conventional Commits), uv, Conda / Mamba, Linux (Pop!\_OS / Ubuntu), Windows, macOS, Tailscale, SSH, self-hosting}
   }}
 \end{itemize}
 
@@ -197,7 +196,7 @@
     \resumeItemListEnd
   \resumeSubheading
     {BSc in Computer Engineering (L-8)}{2021 -- 2025}
-    {Universit\`a degli Studi di Padova (UniPD)}{Final grade 95/110}
+    {Universit\`a degli Studi di Padova (UniPD)}{}
   \resumeSubheading
     {Scientific High School Diploma}{2016 -- 2021}
     {Liceo Scientifico G.B. Quadri, Vicenza}{}
@@ -206,6 +205,7 @@
 \section{Awards and Additional Information}
 \resumeItemListStart
   \resumeItem{\textbf{NASA Space Apps Challenge --- Finalist (2018):} high-school hackathon team finalist. \textbf{Olimpiadi di Astrofisica (2017):} Italian national astrophysics competition.}
+  \resumeItem{\textbf{Certifications:} Copilot and Microsoft 365, APL-6500.}
   \resumeItem{\textbf{Languages:} Italian (native); English (C1, IELTS certified); Spanish (basic).}
   \resumeItem{\textbf{Work authorization:} EU citizen (Italian nationality), eligible to work in Austria/EU without visa sponsorship.}
   \resumeItem{\textbf{Availability:} late July / early August 2027 (post-Erasmus) for a 12+ month placement; continuously enrolled in the MSc, with interest in developing a Master's thesis aligned with engineering tooling and applied AI.}
