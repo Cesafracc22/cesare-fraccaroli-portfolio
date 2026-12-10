@@ -1,0 +1,214 @@
+%-------------------------
+% CV in LaTeX
+% Visual style: Jake's Resume (A4) — https://github.com/jakegut/resume
+% Facts: Cesare Fraccaroli CV source (engineering software tooling / applied AI)
+%------------------------
+
+\documentclass[a4paper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{needspace}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\footskip}{8pt}
+
+\addtolength{\oddsidemargin}{-0.55in}
+\addtolength{\evensidemargin}{-0.55in}
+\addtolength{\textwidth}{1.1in}
+\addtolength{\topmargin}{-0.55in}
+\addtolength{\textheight}{1.15in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}
+  {\vspace{-4pt}\scshape\raggedright\large}
+  {}{0em}{}[\color{black}\titlerule \vspace{-4pt}]
+
+\newcommand{\resumeItem}[1]{
+  \item\small{#1 \vspace{0pt}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \needspace{5\baselineskip}\vspace{1pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\small #3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeProjectHeading}[3]{
+  \needspace{6\baselineskip}\item
+  \begin{tabular*}{0.97\textwidth}[t]{@{}p{0.74\textwidth}@{\extracolsep{\fill}}r@{}}
+    \small\textbf{#1} & \small #2 \\
+    \multicolumn{2}{@{}p{0.97\textwidth}@{}}{\small\textit{#3}} \\
+  \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}, itemsep=1pt, topsep=2pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{2pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.18in, itemsep=1pt, topsep=2pt, parsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-3pt}}
+
+\begin{document}
+
+\begin{center}
+  \textbf{\Huge \scshape Cesare Fraccaroli} \\ \vspace{1pt}
+  \small MSc Artificial Intelligence Candidate $|$ Python Engineering Tools, Applied AI/LLM Workflows, Software Quality \\ \vspace{2pt}
+  \small
+  +39 334 997 6746 $|$
+  \href{mailto:cesarefraccaroli@gmail.com}{\underline{cesarefraccaroli@gmail.com}} $|$
+  \href{mailto:cesare.fraccaroli@studenti.univr.it}{\underline{cesare.fraccaroli@studenti.univr.it}} $|$
+  \href{https://github.com/Cesafracc22}{\underline{github.com/Cesafracc22}} \\ \vspace{1pt}
+  \small
+  \href{https://cesare-fraccaroli-portfolio.cesarefraccaroli.workers.dev}{\underline{cesare-fraccaroli-portfolio.cesarefraccaroli.workers.dev}} $|$
+  Vicenza / Verona, Italy $|$
+  Italian (EU citizen) \\ \vspace{1pt}
+  \small Available late July / early August 2027 (12+ months, Master's thesis option)
+\end{center}
+
+\section{Profile}
+{\small Master's student in Artificial Intelligence at the University of Verona (UNIVR) with a BSc in Computer Engineering from the University of Padua (UniPD). Background in Python and C++ application development, LLM and agentic workflow automation, NLP/ML pipelines, relational databases, and software quality (unit testing and structured version control). Translates technical requirements and analytical concepts for non-software stakeholders through high-school teaching and university tutoring. Completing an Erasmus+ exchange at TU Eindhoven (Feb--Jul 2027) in Machine Learning Engineering, Edge Computing, Knowledge Engineering, and Generative AI Models. Available from late July / early August 2027 for a 12+ month student/intern position in engineering software tooling and applied AI, with continuous MSc enrollment and interest in an aligned Master's thesis.\par}
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}, itemsep=0pt, topsep=0pt, parsep=0pt]
+  \small{\item{
+    \textbf{Programming \& Databases}{: Python, C++, SQL (Relational Databases, ER Modelling), C, C\#, Java, Bash, LaTeX} \\
+    \textbf{AI, LLM Workflows \& NLP}{: PyTorch, Hugging Face Transformers, PEFT (LoRA/QLoRA), Ollama (local LLM inference), OpenClaw, multi-provider APIs, tool-use agents, workflow automation, NLTK, Scikit-learn, XGBoost, RAPIDS cuML, OpenCV, Kornia, Gymnasium, MetaDrive, Tianshou} \\
+    \textbf{Application, Data \& UI Tooling}{: FastAPI, Streamlit, Pandas, NumPy, Matplotlib, Seaborn, Unity WebGL} \\
+    \textbf{Quality Engineering, Packaging \& Systems}{: GoogleTest (unit testing), Git / GitHub (Gitflow, Conventional Commits), uv, Conda / Mamba, Linux (Pop!\textunderscore OS / Ubuntu), Windows, macOS, Tailscale, SSH, self-hosting}
+  }}
+\end{itemize}
+
+\section{Selected Projects}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {OpenClaw Self-Hosted Autonomous AI Agent}
+    {2025 -- 2026}
+    {Python; Agentic AI; Ollama; Multi-provider APIs; Tool-Use \& Workspace Automation}
+    \resumeItemListStart
+      \resumeItem{Designed, architected, and deployed an autonomous AI agent on a local server (Mac mini M4) to automate multi-step engineering and operational workflows.}
+      \resumeItem{Integrated local LLM inference via Ollama (qwen3.5:4b, ministral-3:8b, gemma4) with cloud LLM APIs for structured tool-use across Telegram, email, and Google Workspace.}
+    \resumeItemListEnd
+  \resumeProjectHeading
+    {C++ SMT Solver}
+    {2024 -- 2025 $|$ \href{https://github.com/Cesafracc22/equality-list-array-theories-solver}{\underline{GitHub}}}
+    {C++; GoogleTest; Software Architecture \& Automated Verification}
+    \resumeItemListStart
+      \resumeItem{Engineered a modular SMT solver implementing Congruence Closure, Theory of Equality, Theory of Arrays, and DNF backtracking.}
+      \resumeItem{Validated correctness and edge-case reliability with an automated test suite of 108 GoogleTest cases.}
+    \resumeItemListEnd
+  \resumeProjectHeading
+    {LLM Fine-Tuning (LoRA/QLoRA) and NLP Document Pipelines}
+    {2025 -- 2026}
+    {Python; Hugging Face Transformers; PEFT; Text Classification \& Analysis}
+    \resumeItemListStart
+      \resumeItem{Fine-tuned DistilBERT and GPT-2 / DistilGPT-2 with LoRA/QLoRA for automated email routing, achieving $>$50\% precision gain over the base model.}
+      \resumeItem{Built TF-IDF / Word2Vec + K-Means document clustering pipelines on Reuters, evaluated with silhouette and Davies--Bouldin metrics (\href{https://github.com/Cesafracc22/NLTK-corpus-clustering}{\underline{GitHub}}).}
+    \resumeItemListEnd
+  \resumeProjectHeading
+    {Open Food Facts Nutri-Score ML Pipeline and 3D Photogrammetry}
+    {2024 -- 2026 $|$ \href{https://github.com/Cesafracc22/ML_nutriscore_classification}{\underline{GitHub}}}
+    {Python; XGBoost; Scikit-learn; RAPIDS cuML; 3DF Zephyr; Unity WebGL}
+    \resumeItemListStart
+      \resumeItem{Built an end-to-end, leakage-safe classification pipeline across 250k+ structured product records, benchmarking XGBoost, Random Forest, and GPU-accelerated RBF-SVM.}
+      \resumeItem{Developed photogrammetric 3D reconstructions with 3DF Zephyr and published interactive web applications via Unity WebGL.}
+    \resumeItemListEnd
+  \resumeProjectHeading
+    {Martian Terrain Semantic Segmentation and Unsupervised Domain Adaptation}
+    {2026 $|$ \href{https://github.com/Cesafracc22/ai4mars_terrain_segmentation}{\underline{GitHub}}}
+    {Python; PyTorch; Computer Vision}
+    \resumeItemListStart
+      \resumeItem{Trained a ResNet34-U-Net on MSL Curiosity NavCam imagery for 4-class semantic segmentation and evaluated five UDA methods (CORAL, MMD, DANN, ADDA, semi-supervised) across domains, reaching 0.658 mIoU / 0.844~wIoU under scarce labels.}
+    \resumeItemListEnd
+  \resumeProjectHeading
+    {MACURA --- Uncertainty-Aware Model-Based RL}
+    {2026}
+    {Python; PyTorch; MetaDrive / Gymnasium; Tianshou}
+    \resumeItemListStart
+      \resumeItem{Implemented uncertainty-gated model-based RL and benchmarked sample efficiency, stability, and adaptive control against SAC and MBPO baselines.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Experience}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Computer Science Teacher (Class A-041)}{Oct -- Nov 2026}
+    {ITCS Lorgna-Pindemonte, Verona}{19 hours/week}
+    \resumeItemListStart
+      \resumeItem{Delivered structured technical instruction in Python, C++, relational databases (ER modelling, SQL), web fundamentals (HTML/CSS, HTTP/HTTPS), number systems, Von Neumann architecture, and AI literacy.}
+    \resumeItemListEnd
+  \resumeSubheading
+    {University Teaching Tutor --- Machine Learning}{Jul 2026}
+    {Universit\`a degli Studi di Verona}{24 hours}
+    \resumeItemListStart
+      \resumeItem{Supported students on ML coursework by debugging Python data/training pipelines, clarifying algorithms, and enforcing reproducible evaluation practices.}
+    \resumeItemListEnd
+  \resumeSubheading
+    {Computer Science Teacher}{Sep 2025 -- Jun 2026}
+    {Liceo Da Vinci, Arzignano}{}
+    \resumeItemListStart
+      \resumeItem{Designed and taught Python and Object-Oriented Programming curricula, focusing on clean code structure and accessible technical communication for non-expert audiences.}
+    \resumeItemListEnd
+  \resumeSubheading
+    {Private Tutor (Computer Science, Mathematics, Physics)}{2020 -- Present}
+    {Secondary-School Students}{}
+    \resumeItemListStart
+      \resumeItem{Provided 1:1 technical and analytical tutoring tailored to individual learning requirements.}
+    \resumeItemListEnd
+  \resumeSubheading
+    {Educator / Study Support}{Jun -- Sep 2025}
+    {Cooperativa Sociale Studio-Progetto}{}
+    \resumeItemListStart
+      \resumeItem{Facilitated adolescent study groups with emphasis on structured collaboration, leadership, and communication.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {MSc in Artificial Intelligence (LM-18)}{2025 -- Present}
+    {Universit\`a degli Studi di Verona (UNIVR)}{}
+    \resumeItemListStart
+      \resumeItem{Arithmetic GPA: 29.17/30; weighted GPA: 28.88/30; degree-weighted: 105.88/110.}
+      \resumeItem{Key exams: HCI -- Multimodal Systems (6 CFU) 30L; Machine Learning and Deep Learning (12 CFU) 30L; Natural Language Processing (6 CFU) 30L; Computer Vision and Deep Learning (6 CFU) 30L; Automated Reasoning (6 CFU) 29; Planning and Reinforcement Learning (12 CFU) 26.}
+      \resumeItem{Planned coursework: Advanced Programming for AI; Knowledge Representation; Quantum Computing; AI and Finance.}
+    \resumeItemListEnd
+  \resumeSubheading
+    {Erasmus+ Exchange, Department of Mathematics and Computer Science}{Feb -- Jul 2027}
+    {Technische Universiteit Eindhoven (TU/e), Netherlands}{}
+    \resumeItemListStart
+      \resumeItem{Learning Agreement: Machine Learning Engineering; Edge Computing; Knowledge Engineering; Generative AI Models.}
+    \resumeItemListEnd
+  \resumeSubheading
+    {BSc in Computer Engineering (L-8)}{2021 -- 2025}
+    {Universit\`a degli Studi di Padova (UniPD)}{Final grade 95/110}
+  \resumeSubheading
+    {Scientific High School Diploma}{2016 -- 2021}
+    {Liceo Scientifico G.B. Quadri, Vicenza}{}
+\resumeSubHeadingListEnd
+
+\section{Awards and Additional Information}
+\resumeItemListStart
+  \resumeItem{\textbf{NASA Space Apps Challenge --- Finalist (2018):} high-school hackathon team finalist. \textbf{Olimpiadi di Astrofisica (2017):} Italian national astrophysics competition.}
+  \resumeItem{\textbf{Languages:} Italian (native); English (C1, IELTS certified); Spanish (basic).}
+  \resumeItem{\textbf{Work authorization:} EU citizen (Italian nationality), eligible to work in Austria/EU without visa sponsorship.}
+  \resumeItem{\textbf{Availability:} late July / early August 2027 (post-Erasmus) for a 12+ month placement; continuously enrolled in the MSc, with interest in developing a Master's thesis aligned with engineering tooling and applied AI.}
+\resumeItemListEnd
+
+\end{document}
